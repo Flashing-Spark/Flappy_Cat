@@ -25,9 +25,14 @@ public class FlyBehavior : MonoBehaviour
     }
     private void FixedUpdate()
     {
-        transform.rotation=Quaternion.Euler(0,0,_rb.linearVelocity.y * _rotationSpeed);
+        transform.rotation = Quaternion.Euler(0, 0, _rb.linearVelocity.y * _rotationSpeed);
         //float targetAngle = Mathf.Clamp(_rb.linearVelocity.y * _rotationSpeed, -45f, 25f);
         //Quaternion targetRotation = Quaternion.Euler(0, 0, targetAngle);
         //transform.rotation = Quaternion.Lerp(transform.rotation, targetRotation, Time.fixedDeltaTime * 10f);
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        GameMenager.Instance.GameOver();
     }
 }
