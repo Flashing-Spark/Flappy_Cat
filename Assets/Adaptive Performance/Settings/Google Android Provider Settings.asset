@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-4295374335274475683
+--- !u!114 &-6719180957792933782
 MonoBehaviour:
   m_ObjectHideFlags: 1
   m_CorrespondingSourceObject: {fileID: 0}
@@ -188,7 +188,7 @@ MonoBehaviour:
       m_MinBound: 0.01
       m_MaxBound: 1
   m_AddedScalerViaScan:
-  - {fileID: -4295374335274475683}
+  - {fileID: -6719180957792933782}
   m_ActiveScalerProfile:
     rid: -2
   m_scalerProfileList:

@@ -18,7 +18,21 @@ public class FlyBehavior : MonoBehaviour
 
     private void Update()
     {
-        if (Mouse.current.leftButton.wasPressedThisFrame)
+        bool pressed = false;
+
+        // Obs³uga dotyku na telefonie
+        if (Touchscreen.current != null)
+        {
+            pressed = Touchscreen.current.primaryTouch.press.wasPressedThisFrame;
+        }
+
+        // Obs³uga myszy na PC
+        if (Mouse.current != null)
+        {
+            pressed |= Mouse.current.leftButton.wasPressedThisFrame;
+        }
+
+        if (pressed)
         {
             _rb.linearVelocity = Vector2.up * _velocity;
         }
