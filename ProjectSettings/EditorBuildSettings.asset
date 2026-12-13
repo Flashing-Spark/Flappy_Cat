@@ -9,7 +9,7 @@ EditorBuildSettings:
     path: Assets/Game/Scenes/TestingGrounds.unity
     guid: c850ee8c3b14cc8459e7e186857cf567
   - enabled: 1
-    path: Assets/FlappY_Cat/Game.unity
+    path: Assets/FlappY_Cat/Forest.unity
     guid: 936bb6d4eee280e47931c66615fca84a
   m_configObjects:
     com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: 63fed9b9a8859614bab7fa4086bdc5ac,
